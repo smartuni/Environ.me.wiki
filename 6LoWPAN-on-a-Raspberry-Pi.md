@@ -1,1 +1,3 @@
-Raspberry Pi 802.15.4 radio
+We are using the [Raspberry Pi 802.15.4 radio](http://openlabs.co/store/Raspberry-Pi-802.15.4-radio) to make the Raspberry able to send and receive 6LoWPAN messages.  In our case we get from the Phytec phyWAVE-KW2x if we sent an GET request.
+
+At first we followed the [How to install 6LoWPAN Linux Kernel on Raspberry Pi](https://github.com/RIOT-OS/RIOT/wiki/How-to-install-6LoWPAN-Linux-Kernel-on-Raspberry-Pi). It this was successful your Raspberry Pi 802.15.4 radio works with the Raspberry.
