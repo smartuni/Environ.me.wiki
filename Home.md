@@ -6,6 +6,12 @@
 
 ## Use libcoap with MySQL
 
+Compile the [libcoap and follow this instruction](https://github.com/smartuni/examples/wiki/libcoap)
+and [see here](https://github.com/smartuni/Environ.me/issues/1) . Now you should have a workinglibcoap on your Raspberry.
+
+Now we have to combine MySql and libcoap.
+There fore look [here](https://github.com/smartuni/Environ.me/issues/6).
+
 ## Webserver / Interface
 
 You have to install the following:
