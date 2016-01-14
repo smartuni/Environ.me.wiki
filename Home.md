@@ -24,4 +24,4 @@ maybe you have to add new repository’s with allow you to install python 3 from
 `sudo apt-get install python-mysqldb`
 `sudo apt-get install python3-mysql.connector`
 
-`sudo pip3 install flask flask-login flask-openid flask-mail flask-sqlalchemy sqlalchemy-migrate flask-whooshalchemy flask-wtf flask-babel guess_language flipflop coverage`
+`sudo pip3 install flask flask-login flask-openid flask-mail flask-sqlalchemy sqlalchemy-migrate flask-whooshalchemy flask-wtf flask-babel guess_language flipflop coverage views`
