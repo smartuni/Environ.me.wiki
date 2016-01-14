@@ -16,21 +16,12 @@ There fore look [here](https://github.com/smartuni/Environ.me/issues/6).
 
 You have to install the following:
 
-sudo apt-get -y install python3
-sudo apt-get -y install mysql-server
+maybe you have to add new repository’s with allow you to install python 3 from the repositories.
 
-sudo apt-get install python-mysqldb
-sudo apt-get install python3-mysql.connector
+`sudo apt-get -y install python3`
+`sudo apt-get -y install mysql-server`
 
-pip3 install flask
-pip3 install flask-login
-pip3 install flask-openid
-pip3 install flask-mail
-pip3 install flask-sqlalchemy
-pip3 install sqlalchemy-migrate
-pip3 install flask-whooshalchemy
-pip3 install flask-wtf
-pip3 install flask-babel
-pip3 install guess_language
-pip3 install flipflop
-pip3 install coverage
+`sudo apt-get install python-mysqldb`
+`sudo apt-get install python3-mysql.connector`
+
+`pip3 install flask flask-login flask-openid flask-mail flask-sqlalchemy sqlalchemy-migrate flask-whooshalchemy flask-wtf flask-babel guess_language flipflop coverage`
