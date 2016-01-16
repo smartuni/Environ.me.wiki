@@ -18,7 +18,7 @@ You find the modified MySQL-Coap-Client [here](https://github.com/smartuni/Envir
 
 You have to install the following:
 
-maybe you have to add new repository’s with allow you to install python 3 from the repositories.
+Maybe you have to add new repository’s	which allow you to install python 3 from the repositories.
 
 `sudo apt-get install python3 mysql-server python-mysqldb python3-mysql.connector`
 
