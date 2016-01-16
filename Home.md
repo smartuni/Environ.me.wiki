@@ -11,6 +11,8 @@ and [see here](https://github.com/smartuni/Environ.me/issues/1) . Now you should
 
 Now we have to combine MySql and libcoap.
 There fore look [here](https://github.com/smartuni/Environ.me/issues/6).
+To write data from a c-program to MySQL I used this [tutorial](http://zetcode.com/db/mysqlc/).
+You find the modified MySQL-Coap-Client [here](https://github.com/smartuni/Environ.me/tree/master/libcoapAndMysqlClient).
 
 ## Webserver / Interface
 
