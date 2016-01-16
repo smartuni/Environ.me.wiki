@@ -20,12 +20,6 @@ You have to install the following:
 
 maybe you have to add new repository’s with allow you to install python 3 from the repositories.
 
-`sudo apt-get -y install python3`
-
-`sudo apt-get -y install mysql-server`
-
-`sudo apt-get install python-mysqldb`
-
-`sudo apt-get install python3-mysql.connector`
+`sudo apt-get install python3 mysql-server python-mysqldb python3-mysql.connector`
 
 `sudo pip3 install flask flask-login flask-openid flask-mail flask-sqlalchemy sqlalchemy-migrate flask-whooshalchemy flask-wtf flask-babel guess_language flipflop coverage`
